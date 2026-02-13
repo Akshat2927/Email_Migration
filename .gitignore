@@ -1,0 +1,24 @@
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Build
+target/
+build/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+*.json
+tokens/
+.env
+application.properties
+
+# Maven wrapper logs
+.mvn/wrapper/maven-wrapper.jar
